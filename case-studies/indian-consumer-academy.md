@@ -32,7 +32,7 @@ For the medicine-packaging film, I developed three title-and-thumbnail direction
 
 ## 5. Results and lessons
 
-The channel has a real audience of **6,120 followers**, alongside a documented sequence of creative alternatives, review findings and product revisions. The work demonstrates product ownership, requirements definition, hypothesis development, prioritization, AI-assisted development, release validation and technical communication. The next measurement step is to connect published versions to watch time, completion, saves/shares per reached account and follows, keeping topic and distribution differences visible.
+The captured public profile showed **6,120 followers**. The production records show the creative alternatives, review findings and revisions that shaped the work. The work demonstrates product ownership, requirements definition, hypothesis development, prioritization, AI-assisted development, release validation and technical communication. The next measurement step is to connect published versions to watch time, completion, saves/shares per reached account and follows, keeping topic and distribution differences visible.
 
 **Measurement boundary:** no private Insights export or controlled comparison was available in the reviewed materials. This case does not attribute follower growth to a specific revision or claim a retention lift. The product framing is a retrospective synthesis of the repository's actual decisions.
 

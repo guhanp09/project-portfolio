@@ -14,6 +14,7 @@ Runnable source, models, tests and documentation. Each repository describes its 
 
 - **[Indian Consumer Academy — Audience & Product Iteration](case-studies/indian-consumer-academy.md)** — Consumer-education Instagram channel with 6,120 followers in the reviewed profile snapshot; documented content decisions, creative alternatives and a one-page case study.
 - **[OpenAtlas — Multilingual Search & Launch Evaluation](https://github.com/guhanp09/openatlas)** — English/Bengali/Telugu search prototype; 1,222 held-out queries, language-level quality checks and measured data-saver payloads on a derived TyDi QA retrieval task.
+- **[SourcePatch — Review Notes After Source Changes](https://github.com/guhanp09/sourcepatch)** — Local review of exported NotebookLM notes with versioned evidence, human-approved corrections and 26 authored revision scenarios.
 - **[FirstMile — Onboarding Experiments & Launch Guardrails](https://github.com/guhanp09/firstmile)** — CSV funnel analysis, fixed-horizon experiments, allocation checks and error guardrails, demonstrated with synthetic events.
 - **[SignalDesk — Evaluated ML Support Routing](https://github.com/guhanp09/signaldesk)** — 77-intent classifier with validation-selected review thresholds; 92.0% accepted-query precision at 90.8% coverage on the public BANKING77 test set.
 - **[MarketLane — Marketplace Launch & Unit Economics](https://github.com/guhanp09/marketlane)** — 268 simulation runs comparing launch breadth, pricing and matching policies; transaction ledgers and explicit economic assumptions.
@@ -56,14 +57,14 @@ Runnable source, models, tests and documentation. Each repository describes its 
 - **[CashCycle — Receivables & Cash Forecasting](https://github.com/guhanp09/cashcycle)** — Simulated cash forecasts, receivables ageing and formula-driven Excel models.
 ## Software and products
 
-- **[ByteSized Careers — Hiring Marketplace](https://github.com/guhanp09/bytesized-careers)** — Pre-launch full-stack marketplace with application, messaging and administration workflows.
+- **[CreatorJobs — Hiring Marketplace](https://github.com/guhanp09/bytesized-careers)** — Pre-launch full-stack marketplace with application, messaging and administration workflows.
 - **[ByteSized Careers — Early Access Waitlist](https://github.com/guhanp09/bytesized-careers-waitlist)** — Resumable onboarding, verified email and protected administration.
 - **[Online Dictionary Admin](https://github.com/guhanp09/online-dictionary-admin)** — Android client, FastAPI backend, MySQL persistence and automated checks.
 - **[Diagonal Grid Puzzle](https://github.com/guhanp09/diagonal-grid-puzzle-2021)** — Unity puzzle with independently tested diagonal-reachability rules; reconstructed source is documented.
 ## Writing and visual communication
 
 - **[Over the Fence — Illustrated Mathematics Book](https://github.com/guhanp09/over-the-fence)** — Existing 121-page book, chapter source and programmatic illustration/publishing pipeline.
-- **[Indian Finance Academy — Programmatic Films](https://github.com/guhanp09/indian-finance-academy-films)** — Public source, storyboards and production assets for selected Remotion films.
+- **[Finance Film Production Archive](https://github.com/guhanp09/indian-finance-academy-films)** — Source, storyboards and production assets for three Remotion films published on Indian Consumer School’s YouTube channel.
 
 ## Published writing
 

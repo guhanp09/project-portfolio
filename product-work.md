@@ -1,10 +1,17 @@
 # Guhan Purushothaman — Product Work
 
-I build products and analytical tools that make a decision inspectable: what problem is being addressed, what was implemented, what the evidence supports, and what needs to happen next. My work spans a consumer-education channel, a creator hiring marketplace, customer-support tools, experimentation and technical communication.
+My product work covers consumer education, creator hiring, search, support routing and experimentation. The six projects below began as independent work over several years. I used AI-assisted tools to consolidate, document and publish this portfolio. The features and results on this page describe the linked versions and evaluations.
 
-The search prototype and three analytical tools below use public data or explicitly synthetic scenarios. The repositories include runnable code, tests, product briefs, decision records and committed reports.
+| Project | Original project work | GitHub portfolio record |
+| --- | --- | --- |
+| MarketLane | July–December 2022 | Public branch recorded 11 November 2026 |
+| FirstMile | January–May 2023 | Repository created 11 November 2026 |
+| SignalDesk | May–October 2024 | Repository created 11 November 2026 |
+| SourcePatch | April–September 2025 | Public activity recorded 12 November 2026 IST |
+| OpenAtlas | February–June 2026 | Public activity recorded 11 November 2026 |
+| Over the Fence | June 2022–December 2024 | Public branch recorded 11 November 2026 |
 
-## A real audience: Indian Consumer Academy
+## Indian Consumer Academy — Consumer education
 
 **Audience:** the public Instagram profile showed **6,120 followers and 4 posts** in the snapshot reviewed.
 
@@ -18,7 +25,7 @@ The search prototype and three analytical tools below use public data or explici
 
 [Instagram](https://www.instagram.com/indianconsumeracademy/) · [Case study](case-studies/indian-consumer-academy.md) · [One-page PDF](case-studies/indian-consumer-academy.pdf) · [Evidence](case-studies/evidence/consumer-education-decisions.md)
 
-## Multilingual information access: OpenAtlas
+## OpenAtlas — Multilingual information access
 
 **Problem:** a reader needs useful sources in a chosen language, enough context to judge them, and control over preview size.
 
@@ -30,19 +37,29 @@ The search prototype and three analytical tools below use public data or explici
 
 [Code and prototype setup](https://github.com/guhanp09/openatlas) · [Evaluation](https://github.com/guhanp09/openatlas/blob/main/reports/decision.md) · [Product brief](https://github.com/guhanp09/openatlas/blob/main/docs/product-brief.md) · [Research and launch plan](https://github.com/guhanp09/openatlas/blob/main/docs/launch-plan.md)
 
-## A working product: ByteSized Careers
+## ByteSized Careers — Hiring marketplace and early access
 
 **Problem:** creative hiring involves fragmented job information, portfolios, applications and follow-up.
 
-**Built:** a pre-launch marketplace with job posting, talent portfolios, applicant pipelines, messaging and interview coordination. An AI-assisted import turns supplied job text or supported public URLs into an editable private draft with source evidence and missing-information review. Manual posting remains available independently of AI.
+**Built:** CreatorJobs, a pre-launch marketplace with job posting, talent portfolios, applicant pipelines, messaging and interview coordination. An AI-assisted import turns supplied job text or supported public URLs into an editable private draft with source evidence and missing-information review. Manual posting remains available independently of AI.
 
 **Product choice:** require review before imported information becomes a listing. The companion early-access product uses saved onboarding steps, verified email, consent-aware contact capture and protected administration.
 
 **Evidence and status:** the waitlist is deployed; the main marketplace is pre-launch. No adoption or revenue claim is made.
 
-[Marketplace source](https://github.com/guhanp09/bytesized-careers) · [Onboarding source](https://github.com/guhanp09/bytesized-careers-waitlist) · [Early access](https://bytesizedcareers.com/early-access)
+[CreatorJobs marketplace source](https://github.com/guhanp09/bytesized-careers) · [Onboarding source](https://github.com/guhanp09/bytesized-careers-waitlist) · [Early access](https://bytesizedcareers.com/early-access)
 
-## An ML feature with a review boundary: SignalDesk
+## SourcePatch — Review notes after a source changes
+
+**Problem:** a cited passage can stay the same while a change elsewhere in its source alters what the note should say.
+
+**Built:** a local-first browser tool for reviewing exported NotebookLM notes. It links passages to versioned source evidence, shows what changed and records human-approved corrections.
+
+**Evaluated:** in 26 authored revision scenarios, an excerpt-only check missed six context changes that warranted review. This exposed a gap in the simpler policy and informed a separate review state.
+
+[Live demo](https://guhanp09.github.io/sourcepatch/) · [Case study](https://github.com/guhanp09/sourcepatch/blob/main/docs/CASE_STUDY.md) · [Evaluation](https://github.com/guhanp09/sourcepatch/blob/main/evaluation/RESULTS.md)
+
+## SignalDesk — Support routing with human review
 
 **Problem:** support teams need useful routing suggestions without treating every model prediction as reliable.
 
@@ -50,11 +67,11 @@ The search prototype and three analytical tools below use public data or explici
 
 **Measured:** 87.9% overall accuracy on 3,080 BANKING77 test queries. At the selected threshold, accepted-query precision is 92.0% at 90.8% coverage. There are still **223 wrong accepted routes**.
 
-**Decision:** retain a reviewed pilot. Handwritten challenge failures show that in-domain precision does not establish domain-boundary safety. Suggested routes never send replies or change accounts. Review-cost estimates are hypothetical assumptions, not measured savings.
+**Decision:** recommend a human-reviewed pilot. Handwritten challenge failures show that in-domain precision does not establish domain-boundary safety. Suggested routes never send replies or change accounts. Review-cost estimates are hypothetical assumptions, not measured savings.
 
 [Code and setup](https://github.com/guhanp09/signaldesk) · [Evaluation and failures](https://github.com/guhanp09/signaldesk/blob/main/reports/evaluation.md) · [Product brief](https://github.com/guhanp09/signaldesk/blob/main/docs/product-brief.md) · [Checks](https://github.com/guhanp09/signaldesk/actions)
 
-## A defensible launch decision: FirstMile
+## FirstMile — Experiment checks for onboarding
 
 **Problem:** an onboarding experiment can look successful when event instrumentation, incomplete observation windows or increased errors make the result unreliable.
 
@@ -66,7 +83,7 @@ The search prototype and three analytical tools below use public data or explici
 
 [Code and setup](https://github.com/guhanp09/firstmile) · [Scenario results](https://github.com/guhanp09/firstmile/blob/main/reports/summary.json) · [Event contract](https://github.com/guhanp09/firstmile/blob/main/docs/event-contract.md) · [Checks](https://github.com/guhanp09/firstmile/actions)
 
-## A simpler policy that won: MarketLane
+## MarketLane — Choosing a marketplace matching policy
 
 **Problem:** a creative-services marketplace must choose launch breadth, fees and allocation rules while balancing fulfilment, seller payouts and platform contribution.
 
@@ -85,7 +102,7 @@ The search prototype and three analytical tools below use public data or explici
 | [Casebook](https://github.com/guhanp09/casebook) | Version-aware retrieval over 1,365 public documentation and issue chunks; cited excerpts, abstention and a documented 78-question author-developed evaluation. |
 | [Online Dictionary Admin](https://github.com/guhanp09/online-dictionary-admin) | Android/Kotlin client and FastAPI/MySQL service; indexed lookup, validation, audit history and automated checks. |
 | [Diagonal Grid Puzzle](https://github.com/guhanp09/diagonal-grid-puzzle-2021) | Unity/C# puzzle with diagonal reachability and completion feedback; source reconstruction and independent boundary/blocker tests are documented. |
-| [Over the Fence](https://github.com/guhanp09/over-the-fence) | A 121-page book explaining seven mathematical ideas with dialogue and 68 illustrations, plus a reproducible publishing workflow. |
-| [Indian Finance Academy films](https://github.com/guhanp09/indian-finance-academy-films) | Research, scripts, storyboards and Remotion/React production assets for finance documentaries. |
+| [Over the Fence](https://github.com/guhanp09/over-the-fence) | A 121-page illustrated mathematics book with chapter source, 65 programmatic figures and a publishing workflow. |
+| [Finance film production archive](https://github.com/guhanp09/indian-finance-academy-films) | Research, scripts, storyboards and Remotion/React assets for three films published on Indian Consumer School’s YouTube channel. |
 
 [Browse the full portfolio](README.md)

@@ -43,6 +43,6 @@ The examples are synthetic. Their activation difference is a generated condition
 - [MarketLane](https://github.com/guhanp09/marketlane): marketplace matching, pricing and unit-economics scenarios across 268 simulations.
 - [SignalDesk](https://github.com/guhanp09/signaldesk): support-intent classification, independent test evaluation and validation-selected review thresholds.
 - [Indian Consumer Academy](case-studies/indian-consumer-academy.md): consumer research, public explanations and documented production decisions; 6,120 followers in the reviewed profile snapshot.
-- [ByteSized Careers](https://github.com/guhanp09/bytesized-careers) and [early access](https://github.com/guhanp09/bytesized-careers-waitlist): a pre-launch marketplace and deployed registration workflows.
+- [CreatorJobs](https://github.com/guhanp09/bytesized-careers) and [ByteSized Careers early access](https://github.com/guhanp09/bytesized-careers-waitlist): pre-launch marketplace source and a deployed registration workflow.
 
 [All portfolio areas](README.md) · [All public repositories](https://github.com/guhanp09?tab=repositories)
