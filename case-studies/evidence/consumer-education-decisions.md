@@ -1,6 +1,6 @@
 # Indian Consumer Academy: decision evidence
 
-Prepared 11 November 2026 from the creator's local production repository. This is a curated summary of existing records, not a reconstruction of Instagram analytics. Source document names below identify the original records; they are not links to public files.
+Prepared from the creator's local production repository. This is a curated summary of existing records, not a reconstruction of Instagram analytics. Source document names below identify the original records; they are not links to public files.
 
 | Record | What it documents | What it supports |
 |---|---|---|
@@ -18,6 +18,6 @@ The creator identified Claude as a development assistant. The implementation and
 
 ## Public audience observation
 
-The public profile at [@indianconsumeracademy](https://www.instagram.com/indianconsumeracademy/) returned **6,120 followers, 0 following and 4 posts** in its HTML description on 11 November 2026 at 13:34 UTC. The [structured observation](instagram-public-snapshot.json) records the source and time. This supersedes the approximate 6,200 figure supplied during résumé preparation for the current résumé's audience statement.
+The public profile at [@indianconsumeracademy](https://www.instagram.com/indianconsumeracademy/) returned **6,120 followers, 0 following and 4 posts** in the reviewed HTML description. The [structured observation](instagram-public-snapshot.json) records the source and observed figures. This supersedes the approximate 6,200 figure supplied during résumé preparation for the current résumé's audience statement.
 
 The profile count is a single observation. It does not establish growth velocity, unique reach, retention, engagement rate or the effect of an individual creative change. No third-party reel-view estimate is used in the résumé or case study.

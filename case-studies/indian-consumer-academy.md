@@ -4,7 +4,7 @@
 
 [Instagram channel](https://www.instagram.com/indianconsumeracademy/) · [One-page PDF](indian-consumer-academy.pdf)
 
-**6,120 followers · 4 posts listed on the public profile · Snapshot: 11 November 2026.** These are audience totals, not a measured growth rate. [Snapshot source](evidence/instagram-public-snapshot.json).
+**6,120 followers · 4 posts in the public profile snapshot.** These are audience totals, not a measured growth rate. [Snapshot source](evidence/instagram-public-snapshot.json).
 
 ## 1. Audience problem and content hypothesis
 

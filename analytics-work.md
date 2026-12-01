@@ -20,7 +20,7 @@ The question is whether publisher yield improved or traffic shifted toward highe
 
 In the generated fixture, request RPM rises from $1.168 to $1.724, while current yield at baseline traffic weights is $1.021. Market/device/ad-unit analysis exposes a modeled India/mobile delivery problem. The report proposes investigation and a controlled test; it does not claim a real publisher result or causal lift.
 
-The responsive review has shareable filters, SQL-derived percentiles, CSV export and metric definitions. A sourced comparison of Google Ad Manager, Prebid and Kevel reporting workflows informs scope. Proposed stakeholder perspectives are documented as proposals, not actual team meetings. Initial implementation: November 2026.
+The responsive review has shareable filters, SQL-derived percentiles, CSV export and metric definitions. A sourced comparison of Google Ad Manager, Prebid and Kevel reporting workflows informs scope. Proposed stakeholder perspectives are documented as proposals, not actual team meetings.
 
 ## Revenue Anatomy — Commercial performance review
 
@@ -42,7 +42,7 @@ The examples are synthetic. Their activation difference is a generated condition
 
 - [MarketLane](https://github.com/guhanp09/marketlane): marketplace matching, pricing and unit-economics scenarios across 268 simulations.
 - [SignalDesk](https://github.com/guhanp09/signaldesk): support-intent classification, independent test evaluation and validation-selected review thresholds.
-- [Indian Consumer Academy](case-studies/indian-consumer-academy.md): consumer research, public explanations and documented production decisions; 6,120 followers in the November 2026 snapshot.
+- [Indian Consumer Academy](case-studies/indian-consumer-academy.md): consumer research, public explanations and documented production decisions; 6,120 followers in the reviewed profile snapshot.
 - [ByteSized Careers](https://github.com/guhanp09/bytesized-careers) and [early access](https://github.com/guhanp09/bytesized-careers-waitlist): a pre-launch marketplace and deployed registration workflows.
 
 [All portfolio areas](README.md) · [All public repositories](https://github.com/guhanp09?tab=repositories)
