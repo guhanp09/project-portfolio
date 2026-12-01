@@ -2,11 +2,11 @@
 
 I build products and analytical tools that make a decision inspectable: what problem is being addressed, what was implemented, what the evidence supports, and what needs to happen next. My work spans a consumer-education channel, a creator hiring marketplace, customer-support tools, experimentation and technical communication.
 
-The search prototype and three analytical tools below were implemented in **November 2026**. Their results come from public data or explicitly synthetic scenarios. The repositories include runnable code, tests, product briefs, decision records and committed reports.
+The search prototype and three analytical tools below use public data or explicitly synthetic scenarios. The repositories include runnable code, tests, product briefs, decision records and committed reports.
 
 ## A real audience: Indian Consumer Academy
 
-**Audience:** the public Instagram profile lists **6,120 followers and 4 posts**, observed on 11 November 2026.
+**Audience:** the public Instagram profile showed **6,120 followers and 4 posts** in the snapshot reviewed.
 
 **Problem:** make the economics and supply-chain mechanisms behind familiar consumer questions understandable through visual explainers.
 
