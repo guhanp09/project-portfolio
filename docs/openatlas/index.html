@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Readers choose a language and inspect source passages before opening them. Compare the ranking results and see where the next reader test should start.">
+  <title>OpenAtlas · Guhan Purushothaman</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body class="openatlas">
+<a class="skip" href="#content">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner wrap">
+    <a class="wordmark" href="../index.html">Guhan Purushothaman</a>
+    <nav class="header-links" aria-label="Site navigation">
+      <a href="../index.html#projects">All projects</a>
+      <a href="https://github.com/guhanp09/openatlas">GitHub repository</a>
+    </nav>
+  </div>
+</header>
+<main id="content" tabindex="-1">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">OpenAtlas</p>
+      <h1>Find a source in the language you choose.</h1>
+      <p class="lead">Readers choose a language and inspect source passages before opening them. Compare the ranking results and see where the next reader test should start.</p>
+      <div class="actions">
+        <a class="button" href="#try">Compare languages</a>
+        <a class="secondary" href="https://github.com/guhanp09/openatlas/blob/main/reports/decision.md">Search evaluation</a>
+      </div>
+    </div>
+    <div class="workbench" id="try" tabindex="-1">
+    <div class="bench-head">
+      <p class="eyebrow">Held-out search benchmark</p>
+      <h2>Which ranking finds the source?</h2>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Benchmark language">
+      <button type="button" class="tab" id="tab-case-0" role="tab" aria-controls="case-0" aria-selected="true" tabindex="0">Telugu</button>
+      <button type="button" class="tab" id="tab-case-1" role="tab" aria-controls="case-1" aria-selected="false" tabindex="-1">Bengali</button>
+      <button type="button" class="tab" id="tab-case-2" role="tab" aria-controls="case-2" aria-selected="false" tabindex="-1">English</button>
+    </div>
+    <section class="panel" id="case-0" role="tabpanel" aria-labelledby="tab-case-0" tabindex="0">
+      <div class="panel-title">
+        <h3>Relevant passage in the top five</h3>
+        <span>669 held-out queries</span>
+      </div>
+      <div class="meters">
+      <div class="meter baseline">
+        <span>Word-only ranking</span><span class="value">71.7%</span>
+        <span class="meter-track" aria-hidden="true"><span class="meter-fill" style="--percent: 71.7%"></span></span>
+      </div>
+      <div class="meter">
+        <span>Word and character ranking</span><span class="value">75.2%</span>
+        <span class="meter-track" aria-hidden="true"><span class="meter-fill" style="--percent: 75.2%"></span></span>
+      </div>
+      </div>
+      <p class="note">Telugu still had the lowest recall after the change. Prioritize its missed passages and test how readers use the previews.</p>
+    </section>
+    <section class="panel" id="case-1" role="tabpanel" aria-labelledby="tab-case-1" tabindex="0" hidden>
+      <div class="panel-title">
+        <h3>Relevant passage in the top five</h3>
+        <span>113 held-out queries</span>
+      </div>
+      <div class="meters">
+      <div class="meter baseline">
+        <span>Word-only ranking</span><span class="value">69.9%</span>
+        <span class="meter-track" aria-hidden="true"><span class="meter-fill" style="--percent: 69.9%"></span></span>
+      </div>
+      <div class="meter">
+        <span>Word and character ranking</span><span class="value">91.2%</span>
+        <span class="meter-track" aria-hidden="true"><span class="meter-fill" style="--percent: 91.2%"></span></span>
+      </div>
+      </div>
+      <p class="note">The largest gain came from the smallest language sample. Check comprehension with native readers before drawing a wider conclusion.</p>
+    </section>
+    <section class="panel" id="case-2" role="tabpanel" aria-labelledby="tab-case-2" tabindex="0" hidden>
+      <div class="panel-title">
+        <h3>Relevant passage in the top five</h3>
+        <span>440 held-out queries</span>
+      </div>
+      <div class="meters">
+      <div class="meter baseline">
+        <span>Word-only ranking</span><span class="value">88.0%</span>
+        <span class="meter-track" aria-hidden="true"><span class="meter-fill" style="--percent: 88.0%"></span></span>
+      </div>
+      <div class="meter">
+        <span>Word and character ranking</span><span class="value">92.5%</span>
+        <span class="meter-track" aria-hidden="true"><span class="meter-fill" style="--percent: 92.5%"></span></span>
+      </div>
+      </div>
+      <p class="note">The ranking blend improved top-five recall. Check whether readers can judge a source from the shorter preview.</p>
+    </section>
+    <dl class="detail">
+      <dt>Preview size</dt>
+      <dd>Compact previews cut response bytes 39.8% per query on average. Readers can expand the preview to recover context.</dd>
+    </dl>
+  </div>
+  </div>
+</section>
+<section class="wrap explain" aria-label="Design and evaluation">
+  <div class="explain-grid">
+    <article><h3>What I built</h3><p>A language picker, links to source passages and compact previews for readers who want to verify a source in their preferred language.</p></article>
+    <article><h3>What the benchmark showed</h3><p>On 1,222 held-out queries over 3,931 passages, the word-and-character blend raised language-balanced top-five recall from 76.5% to 86.3%. The ranking weight was selected on a separate validation set.</p></article>
+    <article><h3>What I would test next</h3><p>Run a moderated reader pilot that measures whether people can find and understand a useful source after reading a compact preview. Start with Telugu error cases.</p></article>
+  </div>
+  <nav class="evidence-links" aria-label="Project evidence">
+    <a href="https://github.com/guhanp09/openatlas/blob/main/reports/decision.md">Search evaluation</a>
+    <a href="https://github.com/guhanp09/openatlas/blob/main/docs/product-brief.md">Product brief</a>
+    <a href="https://github.com/guhanp09/openatlas/blob/main/docs/launch-plan.md">Pilot plan</a>
+    <a href="https://github.com/guhanp09/openatlas">Run from source</a>
+  </nav>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <a href="https://github.com/guhanp09/project-portfolio/blob/main/product-work.md">Product portfolio on GitHub</a>
+    <a href="../sourcepatch/">Next project: SourcePatch</a>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Compare routing policies for the same 3,080 banking support queries. See how a review cutoff changes both wrong suggestions and workload.">
+  <title>SignalDesk · Guhan Purushothaman</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body class="signaldesk">
+<a class="skip" href="#content">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner wrap">
+    <a class="wordmark" href="../index.html">Guhan Purushothaman</a>
+    <nav class="header-links" aria-label="Site navigation">
+      <a href="../index.html#projects">All projects</a>
+      <a href="https://github.com/guhanp09/signaldesk">GitHub repository</a>
+    </nav>
+  </div>
+</header>
+<main id="content" tabindex="-1">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">SignalDesk</p>
+      <h1>Decide which support requests need review.</h1>
+      <p class="lead">Compare routing policies for the same 3,080 banking support queries. See how a review cutoff changes both wrong suggestions and workload.</p>
+      <div class="actions">
+        <a class="button" href="#try">Compare routing policies</a>
+        <a class="secondary" href="https://github.com/guhanp09/signaldesk/blob/main/reports/evaluation.md">Routing evaluation</a>
+      </div>
+    </div>
+    <div class="workbench" id="try" tabindex="-1">
+    <div class="bench-head">
+      <p class="eyebrow">Held-out BANKING77 benchmark</p>
+      <h2>Where should routing stop?</h2>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Routing policies">
+      <button type="button" class="tab" id="tab-case-0" role="tab" aria-controls="case-0" aria-selected="true" tabindex="0">Review cutoff</button>
+      <button type="button" class="tab" id="tab-case-1" role="tab" aria-controls="case-1" aria-selected="false" tabindex="-1">Route all</button>
+      <button type="button" class="tab" id="tab-case-2" role="tab" aria-controls="case-2" aria-selected="false" tabindex="-1">Review all</button>
+    </div>
+    <section class="panel" id="case-0" role="tabpanel" aria-labelledby="tab-case-0" tabindex="0">
+      <div class="panel-title">
+        <h3>Accept higher-scoring suggestions</h3>
+        <span>Validation-selected policy</span>
+      </div>
+      <dl class="metrics">
+        <div><dt>Accepted precision</dt><dd>92.0%</dd></div>
+        <div><dt>Coverage</dt><dd>90.8%</dd></div>
+        <div><dt>Sent to review</dt><dd>282</dd></div>
+      </dl>
+      <p class="note">223 accepted suggestions were wrong. The next test is a shadow pilot where reviewers can inspect every route.</p>
+    </section>
+    <section class="panel" id="case-1" role="tabpanel" aria-labelledby="tab-case-1" tabindex="0" hidden>
+      <div class="panel-title">
+        <h3>Offer a route for every query</h3>
+        <span>Same held-out benchmark</span>
+      </div>
+      <dl class="metrics">
+        <div><dt>Correct suggestions</dt><dd>87.9%</dd></div>
+        <div><dt>Coverage</dt><dd>100%</dd></div>
+        <div><dt>Wrong routes</dt><dd>373</dd></div>
+      </dl>
+      <p class="note">The review cutoff avoids 150 wrong suggestions in this test and sends 282 cases to review.</p>
+    </section>
+    <section class="panel" id="case-2" role="tabpanel" aria-labelledby="tab-case-2" tabindex="0" hidden>
+      <div class="panel-title">
+        <h3>Ask a person to review every query</h3>
+        <span>Policy reference</span>
+      </div>
+      <dl class="metrics">
+        <div><dt>Automatic suggestions</dt><dd>0</dd></div>
+        <div><dt>Sent to review</dt><dd>3,080</dd></div>
+      </dl>
+      <p class="note">Use this reference to plan review workload. Reviewer accuracy, turnaround time and operating cost need separate measurement.</p>
+    </section>
+    <dl class="detail">
+      <dt>Test scope</dt>
+      <dd>The official test split reports outcomes after the threshold was selected on validation data.</dd>
+    </dl>
+  </div>
+  </div>
+</section>
+<section class="wrap explain" aria-label="Design and evaluation">
+  <div class="explain-grid">
+    <article><h3>Who it helps</h3><p>Support teams can use suggestions to triage banking queries and reserve unclear cases for people who can read the context.</p></article>
+    <article><h3>Where I drew the line</h3><p>The chosen cutoff sent 282 of 3,080 test queries to review. It improved accepted-suggestion precision while leaving 223 wrong suggestions to investigate.</p></article>
+    <article><h3>What I would test next</h3><p>Ask domain experts to review recommendations in shadow mode. Measure errors by intent, reviewer workload and behavior on out-of-scope queries.</p></article>
+  </div>
+  <nav class="evidence-links" aria-label="Project evidence">
+    <a href="https://github.com/guhanp09/signaldesk/blob/main/reports/evaluation.md">Routing evaluation</a>
+    <a href="https://github.com/guhanp09/signaldesk/blob/main/reports/error_examples.json">Failure examples</a>
+    <a href="https://github.com/guhanp09/signaldesk/blob/main/docs/decisions.md">Decision record</a>
+    <a href="https://github.com/guhanp09/signaldesk">Run from source</a>
+  </nav>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <a href="https://github.com/guhanp09/project-portfolio/blob/main/product-work.md">Product portfolio on GitHub</a>
+    <a href="../firstmile/">Next project: FirstMile</a>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Explore what happens when a creative-services marketplace changes category breadth, matching order or fees under limited seller capacity.">
+  <title>MarketLane · Guhan Purushothaman</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body class="marketlane">
+<a class="skip" href="#content">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner wrap">
+    <a class="wordmark" href="../index.html">Guhan Purushothaman</a>
+    <nav class="header-links" aria-label="Site navigation">
+      <a href="../index.html#projects">All projects</a>
+      <a href="https://github.com/guhanp09/marketlane">GitHub repository</a>
+    </nav>
+  </div>
+</header>
+<main id="content" tabindex="-1">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">MarketLane</p>
+      <h1>Start where buyers can get a match.</h1>
+      <p class="lead">Explore what happens when a creative-services marketplace changes category breadth, matching order or fees under limited seller capacity.</p>
+      <div class="actions">
+        <a class="button" href="#try">Compare launch policies</a>
+        <a class="secondary" href="https://github.com/guhanp09/marketlane/blob/main/reports/decision.md">Decision memo</a>
+      </div>
+    </div>
+    <div class="workbench" id="try" tabindex="-1">
+    <div class="bench-head">
+      <p class="eyebrow">Simulated marketplace policies</p>
+      <h2>Which policy is worth piloting?</h2>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Marketplace policy options">
+      <button type="button" class="tab" id="tab-case-0" role="tab" aria-controls="case-0" aria-selected="true" tabindex="0">Oldest first</button>
+      <button type="button" class="tab" id="tab-case-1" role="tab" aria-controls="case-1" aria-selected="false" tabindex="-1">Daily optimizer</button>
+      <button type="button" class="tab" id="tab-case-2" role="tab" aria-controls="case-2" aria-selected="false" tabindex="-1">Eight categories</button>
+      <button type="button" class="tab" id="tab-case-3" role="tab" aria-controls="case-3" aria-selected="false" tabindex="-1">Higher fee</button>
+    </div>
+    <section class="panel" id="case-0" role="tabpanel" aria-labelledby="tab-case-0" tabindex="0">
+      <div class="panel-title">
+        <h3>Two categories, oldest first</h3>
+        <span>Mean across 40 runs</span>
+      </div>
+      <div class="meter">
+        <span>Requests filled before expiry</span><span class="value">93.7%</span>
+        <span class="meter-track" aria-hidden="true"><span class="meter-fill" style="--percent: 93.7%"></span></span>
+      </div>
+      <dl class="metrics">
+        <div><dt>Modeled contribution per run</dt><dd>2,616</dd></div>
+        <div><dt>P90 wait</dt><dd>1.90 days</dd></div>
+      </dl>
+      <p class="note">Serving older jobs first left fewer requests to expire in the paired simulations. Measure actual willingness to wait in the pilot.</p>
+    </section>
+    <section class="panel" id="case-1" role="tabpanel" aria-labelledby="tab-case-1" tabindex="0" hidden>
+      <div class="panel-title">
+        <h3>Two categories, daily optimization</h3>
+        <span>Mean across 40 runs</span>
+      </div>
+      <div class="meter">
+        <span>Requests filled before expiry</span><span class="value">90.3%</span>
+        <span class="meter-track" aria-hidden="true"><span class="meter-fill" style="--percent: 90.3%"></span></span>
+      </div>
+      <dl class="metrics">
+        <div><dt>Modeled contribution per run</dt><dd>2,525</dd></div>
+        <div><dt>P90 wait</dt><dd>0.73 days</dd></div>
+      </dl>
+      <p class="note">Maximizing today’s matches can leave older jobs waiting. The daily objective does not include future expiry.</p>
+    </section>
+    <section class="panel" id="case-2" role="tabpanel" aria-labelledby="tab-case-2" tabindex="0" hidden>
+      <div class="panel-title">
+        <h3>Broader category coverage</h3>
+        <span>Mean across 40 runs</span>
+      </div>
+      <div class="meter">
+        <span>Requests filled before expiry</span><span class="value">75.1%</span>
+        <span class="meter-track" aria-hidden="true"><span class="meter-fill" style="--percent: 75.1%"></span></span>
+      </div>
+      <dl class="metrics">
+        <div><dt>Modeled contribution per run</dt><dd>1,869</dd></div>
+        <div><dt>P90 wait</dt><dd>1.02 days</dd></div>
+      </dl>
+      <p class="note">Broader choice spreads limited available supply across more categories. Fewer modeled requests were filled.</p>
+    </section>
+    <section class="panel" id="case-3" role="tabpanel" aria-labelledby="tab-case-3" tabindex="0" hidden>
+      <div class="panel-title">
+        <h3>Two categories, 25% fee</h3>
+        <span>Mean across 40 runs</span>
+      </div>
+      <div class="meter">
+        <span>Requests filled before expiry</span><span class="value">83.0%</span>
+        <span class="meter-track" aria-hidden="true"><span class="meter-fill" style="--percent: 83.0%"></span></span>
+      </div>
+      <dl class="metrics">
+        <div><dt>Modeled contribution per run</dt><dd>7,024</dd></div>
+        <div><dt>P90 wait</dt><dd>0.76 days</dd></div>
+      </dl>
+      <p class="note">The higher fee increased contribution in the model and reduced fill. The pilot would need to test seller response.</p>
+    </section>
+    <dl class="detail">
+      <dt>How to read contribution</dt>
+      <dd>Contribution is per simulated run in model units. It deducts processing, support and acquisition costs, including the cost of buyers who never match.</dd>
+    </dl>
+  </div>
+  </div>
+</section>
+<section class="wrap explain" aria-label="Design and evaluation">
+  <div class="explain-grid">
+    <article><h3>What I modeled</h3><p>Buyers have budgets, quality requirements and expiry dates. Sellers have limited daily availability, skill constraints and a minimum payout.</p></article>
+    <article><h3>Why the simpler policy won</h3><p>In paired simulations across the same two categories, oldest-first filled 93.7% of requests. Daily optimization filled 90.3% because it could leave aging requests to expire.</p></article>
+    <article><h3>What I would test next</h3><p>Run a focused two-category pilot to observe how long buyers are willing to wait and when sellers accept the payout. Use the results to replace the simulator’s assumptions.</p></article>
+  </div>
+  <nav class="evidence-links" aria-label="Project evidence">
+    <a href="https://github.com/guhanp09/marketlane/blob/main/reports/decision.md">Decision memo</a>
+    <a href="https://github.com/guhanp09/marketlane/blob/main/reports/scenario_summary.csv">Scenario comparison</a>
+    <a href="https://github.com/guhanp09/marketlane/blob/main/docs/product-brief.md">Model assumptions</a>
+    <a href="https://github.com/guhanp09/marketlane">Run from source</a>
+  </nav>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <a href="https://github.com/guhanp09/project-portfolio/blob/main/product-work.md">Product portfolio on GitHub</a>
+    <a href="../openatlas/">Next project: OpenAtlas</a>
+  </div>
+</footer>
+</body>
+</html>

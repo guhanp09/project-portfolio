@@ -2,6 +2,10 @@
 
 My product work covers consumer education, creator hiring, search, support routing and experimentation. The six projects below began as independent work over several years. I used AI-assisted tools to consolidate, document and publish this portfolio. The features and results on this page describe the linked versions and evaluations.
 
+**[Explore the interactive project walkthroughs](https://guhanp09.github.io/project-portfolio/)**
+
+[![Five interactive product case studies](https://guhanp09.github.io/project-portfolio/assets/previews/portfolio.png)](https://guhanp09.github.io/project-portfolio/)
+
 | Project | Original project work | GitHub portfolio record |
 | --- | --- | --- |
 | MarketLane | July–December 2022 | Public branch recorded 11 November 2026 |
@@ -27,6 +31,8 @@ My product work covers consumer education, creator hiring, search, support routi
 
 ## OpenAtlas — Multilingual information access
 
+[Open the walkthrough](https://guhanp09.github.io/project-portfolio/openatlas/)
+
 **Problem:** a reader needs useful sources in a chosen language, enough context to judge them, and control over preview size.
 
 **Built:** a responsive English, Bengali and Telugu search prototype with source links, an explicit language picker, compact/expanded previews and local retrieval over 3,931 passages from Google Research's TyDi QA data.
@@ -51,6 +57,8 @@ My product work covers consumer education, creator hiring, search, support routi
 
 ## SourcePatch — Review notes after a source changes
 
+[Open the walkthrough](https://guhanp09.github.io/project-portfolio/sourcepatch/)
+
 **Problem:** a cited passage can stay the same while a change elsewhere in its source alters what the note should say.
 
 **Built:** a local-first browser tool for reviewing exported NotebookLM notes. It links passages to versioned source evidence, shows what changed and records human-approved corrections.
@@ -60,6 +68,8 @@ My product work covers consumer education, creator hiring, search, support routi
 [Live demo](https://guhanp09.github.io/sourcepatch/) · [Case study](https://github.com/guhanp09/sourcepatch/blob/main/docs/CASE_STUDY.md) · [Evaluation](https://github.com/guhanp09/sourcepatch/blob/main/evaluation/RESULTS.md)
 
 ## SignalDesk — Support routing with human review
+
+[Open the walkthrough](https://guhanp09.github.io/project-portfolio/signaldesk/)
 
 **Problem:** support teams need useful routing suggestions without treating every model prediction as reliable.
 
@@ -73,6 +83,8 @@ My product work covers consumer education, creator hiring, search, support routi
 
 ## FirstMile — Experiment checks for onboarding
 
+[Open the walkthrough](https://guhanp09.github.io/project-portfolio/firstmile/)
+
 **Problem:** an onboarding experiment can look successful when event instrumentation, incomplete observation windows or increased errors make the result unreliable.
 
 **Built:** a reusable CSV analysis tool for seven-day activation, ordered event funnels, mature-cohort denominators, confidence intervals, fixed-horizon sample planning, assignment-ratio checks and an error-rate guardrail.
@@ -84,6 +96,8 @@ My product work covers consumer education, creator hiring, search, support routi
 [Code and setup](https://github.com/guhanp09/firstmile) · [Scenario results](https://github.com/guhanp09/firstmile/blob/main/reports/summary.json) · [Event contract](https://github.com/guhanp09/firstmile/blob/main/docs/event-contract.md) · [Checks](https://github.com/guhanp09/firstmile/actions)
 
 ## MarketLane — Choosing a marketplace matching policy
+
+[Open the walkthrough](https://guhanp09.github.io/project-portfolio/marketlane/)
 
 **Problem:** a creative-services marketplace must choose launch breadth, fees and allocation rules while balancing fulfilment, seller payouts and platform contribution.
 

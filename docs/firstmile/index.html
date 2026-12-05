@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="A higher activation rate can come with a worse experience. Compare three experiments and see which checks lead to review, stop or block.">
+  <title>FirstMile · Guhan Purushothaman</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body class="firstmile">
+<a class="skip" href="#content">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner wrap">
+    <a class="wordmark" href="../index.html">Guhan Purushothaman</a>
+    <nav class="header-links" aria-label="Site navigation">
+      <a href="../index.html#projects">All projects</a>
+      <a href="https://github.com/guhanp09/firstmile">GitHub repository</a>
+    </nav>
+  </div>
+</header>
+<main id="content" tabindex="-1">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">FirstMile</p>
+      <h1>Decide when an onboarding change is ready.</h1>
+      <p class="lead">A higher activation rate can come with a worse experience. Compare three experiments and see which checks lead to review, stop or block.</p>
+      <div class="actions">
+        <a class="button" href="#try">Compare experiments</a>
+        <a class="secondary" href="https://github.com/guhanp09/firstmile/blob/main/reports/guardrail/decision.md">Error guardrail report</a>
+      </div>
+    </div>
+    <div class="workbench" id="try" tabindex="-1">
+    <div class="bench-head">
+      <p class="eyebrow">Synthetic onboarding experiments</p>
+      <h2>What does this experiment support?</h2>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Onboarding experiment scenarios">
+      <button type="button" class="tab" id="tab-case-0" role="tab" aria-controls="case-0" aria-selected="true" tabindex="0">More errors</button>
+      <button type="button" class="tab" id="tab-case-1" role="tab" aria-controls="case-1" aria-selected="false" tabindex="-1">Healthy run</button>
+      <button type="button" class="tab" id="tab-case-2" role="tab" aria-controls="case-2" aria-selected="false" tabindex="-1">Allocation mismatch</button>
+    </div>
+    <section class="panel" id="case-0" role="tabpanel" aria-labelledby="tab-case-0" tabindex="0">
+      <div class="panel-title">
+        <h3>Seven-day onboarding outcome</h3>
+        <span>Synthetic experiment</span>
+      </div>
+      <p class="result stop">Stop</p>
+      <dl class="metrics">
+        <div><dt>Activation change</dt><dd>+6.92 pp</dd></div>
+        <div><dt>Users hitting errors</dt><dd>+7.50 pp</dd></div>
+      </dl>
+      <p class="note">The share hitting errors rose beyond the 2-point margin. Stop the variant and investigate the failure.</p>
+    </section>
+    <section class="panel" id="case-1" role="tabpanel" aria-labelledby="tab-case-1" tabindex="0" hidden>
+      <div class="panel-title">
+        <h3>Seven-day onboarding outcome</h3>
+        <span>Synthetic experiment</span>
+      </div>
+      <p class="result ">Eligible for review</p>
+      <dl class="metrics">
+        <div><dt>Activation change</dt><dd>+6.92 pp</dd></div>
+        <div><dt>Users hitting errors</dt><dd>+0.04 pp</dd></div>
+      </dl>
+      <p class="note">The planned sample and error margin passed. A product owner can review the result alongside rollout risks.</p>
+    </section>
+    <section class="panel" id="case-2" role="tabpanel" aria-labelledby="tab-case-2" tabindex="0" hidden>
+      <div class="panel-title">
+        <h3>Seven-day onboarding outcome</h3>
+        <span>Synthetic experiment</span>
+      </div>
+      <p class="result block">Blocked</p>
+      <dl class="metrics">
+        <div><dt>Activation change</dt><dd>+6.76 pp</dd></div>
+        <div><dt>Users hitting errors</dt><dd>+0.01 pp</dd></div>
+      </dl>
+      <p class="note">The assigned split departed from plan and the mature sample was too small. Inspect assignment and event tracking.</p>
+    </section>
+    <dl class="detail">
+      <dt>Activation</dt>
+      <dd>Start, verify email and complete a profile in seven days. The denominator includes every assigned user with a complete observation window.</dd>
+    </dl>
+  </div>
+  </div>
+</section>
+<section class="wrap explain" aria-label="Design and evaluation">
+  <div class="explain-grid">
+    <article><h3>What I measured</h3><p>A single activation endpoint connects the signup steps to a product outcome. Error rates and assignment balance check whether it is safe to interpret the result.</p></article>
+    <article><h3>What stopped a rollout</h3><p>In one synthetic case, activation increased by 6.92 percentage points and the share of users hitting errors increased by 7.50 points. The error guardrail stopped the variant.</p></article>
+    <article><h3>What I would test next</h3><p>Ask founders or analysts to read the reports unaided. Check whether they identify the denominator and explain the launch decision correctly.</p></article>
+  </div>
+  <nav class="evidence-links" aria-label="Project evidence">
+    <a href="https://github.com/guhanp09/firstmile/blob/main/reports/guardrail/decision.md">Error guardrail report</a>
+    <a href="https://github.com/guhanp09/firstmile/blob/main/reports/srm/decision.md">Assignment check</a>
+    <a href="https://github.com/guhanp09/firstmile/blob/main/docs/event-contract.md">Event contract</a>
+    <a href="https://github.com/guhanp09/firstmile">Run from source</a>
+  </nav>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <a href="https://github.com/guhanp09/project-portfolio/blob/main/product-work.md">Product portfolio on GitHub</a>
+    <a href="../marketlane/">Next project: MarketLane</a>
+  </div>
+</footer>
+</body>
+</html>

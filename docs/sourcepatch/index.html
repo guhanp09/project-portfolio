@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="An exported note can keep its citation after the source adds an exception. Try three examples and decide what needs human review.">
+  <title>SourcePatch · Guhan Purushothaman</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body class="sourcepatch">
+<a class="skip" href="#content">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner wrap">
+    <a class="wordmark" href="../index.html">Guhan Purushothaman</a>
+    <nav class="header-links" aria-label="Site navigation">
+      <a href="../index.html#projects">All projects</a>
+      <a href="https://github.com/guhanp09/sourcepatch">GitHub repository</a>
+    </nav>
+  </div>
+</header>
+<main id="content" tabindex="-1">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">SourcePatch</p>
+      <h1>Review notes when their sources change.</h1>
+      <p class="lead">An exported note can keep its citation after the source adds an exception. Try three examples and decide what needs human review.</p>
+      <div class="actions">
+        <a class="button" href="#try">Review a sample</a>
+        <a class="secondary" href="https://guhanp09.github.io/sourcepatch/">Open the full demo</a>
+      </div>
+    </div>
+    <div class="workbench" id="try" tabindex="-1">
+    <div class="bench-head">
+      <p class="eyebrow">Authored revision scenarios</p>
+      <h2>What should the editor do?</h2>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Source revision examples">
+      <button type="button" class="tab" id="tab-case-0" role="tab" aria-controls="case-0" aria-selected="true" tabindex="0">Added limitation</button>
+      <button type="button" class="tab" id="tab-case-1" role="tab" aria-controls="case-1" aria-selected="false" tabindex="-1">Changed count</button>
+      <button type="button" class="tab" id="tab-case-2" role="tab" aria-controls="case-2" aria-selected="false" tabindex="-1">Unlinked note</button>
+    </div>
+    <section class="panel" id="case-0" role="tabpanel" aria-labelledby="tab-case-0" tabindex="0">
+      <div class="panel-title">
+        <h3>The quote still matches</h3>
+        <span>Fictional example</span>
+      </div>
+      <p class="result">Review the context</p>
+      <dl class="diff-grid">
+        <div class="diff-box"><dt>Prior evidence</dt><dd>The groups were assigned randomly.</dd></div>
+        <div class="diff-box"><dt>Revised evidence</dt><dd>The groups were assigned randomly. <mark>The result applies only to this course cohort.</mark></dd></div>
+      </dl>
+      <p class="note">Reopen any note that generalizes the result beyond the cohort. An editor decides whether to revise it.</p>
+    </section>
+    <section class="panel" id="case-1" role="tabpanel" aria-labelledby="tab-case-1" tabindex="0" hidden>
+      <div class="panel-title">
+        <h3>The note still says 60</h3>
+        <span>Fictional example</span>
+      </div>
+      <p class="result stop">Propose a correction</p>
+      <dl class="diff-grid">
+        <div class="diff-box"><dt>Prior evidence</dt><dd>The study enrolled <mark>60</mark> participants.</dd></div>
+        <div class="diff-box"><dt>Revised evidence</dt><dd>The study enrolled <mark>80</mark> participants.</dd></div>
+      </dl>
+      <p class="note">Show the revised count beside the original. Require confirmation of the supporting text before applying the edit.</p>
+    </section>
+    <section class="panel" id="case-2" role="tabpanel" aria-labelledby="tab-case-2" tabindex="0" hidden>
+      <div class="panel-title">
+        <h3>The note lacks confirmed evidence</h3>
+        <span>Fictional example</span>
+      </div>
+      <p class="result block">Confirm a source first</p>
+      <dl class="diff-grid">
+        <div class="diff-box"><dt>Prior evidence</dt><dd>The note claims the change improved retention.</dd></div>
+        <div class="diff-box"><dt>Revised evidence</dt><dd>The workspace has no confirmed citation for this claim.</dd></div>
+      </dl>
+      <p class="note">Ask the editor to attach evidence before assigning a freshness status.</p>
+    </section>
+    <dl class="detail">
+      <dt>Policy comparison</dt>
+      <dd>In 26 authored scenarios, checking only the quoted excerpt missed 6 cases that needed review.</dd>
+    </dl>
+  </div>
+  </div>
+</section>
+<section class="wrap explain" aria-label="Design and evaluation">
+  <div class="explain-grid">
+    <article><h3>Who it helps</h3><p>Students and analysts maintaining study guides or research briefs can inspect source changes and preserve a record of what they approved.</p></article>
+    <article><h3>Why context matters</h3><p>Comparing source versions surfaced changed context beside the citation. Explicit approval keeps the correction under the editor’s control.</p></article>
+    <article><h3>What I would test next</h3><p>Compare missed consequential changes and total review time against manual checking. Include the time it takes to link notes to evidence.</p></article>
+  </div>
+  <nav class="evidence-links" aria-label="Project evidence">
+    <a href="https://github.com/guhanp09/sourcepatch/blob/main/evaluation/RESULTS.md">Evaluation results</a>
+    <a href="https://github.com/guhanp09/sourcepatch/blob/main/docs/CASE_STUDY.md">Product case study</a>
+    <a href="https://github.com/guhanp09/sourcepatch/blob/main/docs/RESEARCH_PLAN.md">Proposed study</a>
+    <a href="https://github.com/guhanp09/sourcepatch">Run from source</a>
+  </nav>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <a href="https://github.com/guhanp09/project-portfolio/blob/main/product-work.md">Product portfolio on GitHub</a>
+    <a href="../signaldesk/">Next project: SignalDesk</a>
+  </div>
+</footer>
+</body>
+</html>
