@@ -1,10 +1,10 @@
 # Guhan Purushothaman — Product Work
 
-My product work covers consumer education, creator hiring, search, support routing and experimentation. The six projects below began as independent work over several years. I used AI-assisted tools to consolidate, document and publish this portfolio. The features and results on this page describe the linked versions and evaluations.
+My product work covers consumer education, creator hiring, search, support routing and experimentation. The project timeline records original work and the public GitHub editions. I used AI-assisted tools to consolidate, document and publish this portfolio. The features and results on this page describe the linked versions and evaluations.
 
 **[Explore the guided project tutorials](https://guhanp09.github.io/project-portfolio/)**
 
-[![Five guided product tutorials](https://guhanp09.github.io/project-portfolio/assets/previews/portfolio.png?v=guide)](https://guhanp09.github.io/project-portfolio/)
+[![Product case studies and guided tutorials](https://guhanp09.github.io/project-portfolio/assets/previews/portfolio.png?v=bytesized)](https://guhanp09.github.io/project-portfolio/)
 
 | Project | Original project work | GitHub portfolio record |
 | --- | --- | --- |
@@ -14,6 +14,20 @@ My product work covers consumer education, creator hiring, search, support routi
 | SourcePatch | April–September 2025 | Public activity recorded 12 November 2026 IST |
 | OpenAtlas | February–June 2026 | Public activity recorded 11 November 2026 |
 | Over the Fence | June 2022–December 2024 | Public branch recorded 11 November 2026 |
+
+## ByteSized Careers — Early demand and concierge matching
+
+**Hundreds of early-access signups.** I founded ByteSized Careers to help creative job seekers meet freelance recruiters with matching requirements.
+
+**Concierge matching:** I run the service for early-access users. I compare job seekers’ skills and role preferences with a recruiter’s brief, then make introductions where the requirements align. This gives me a direct view of what both sides need to know before an introduction.
+
+**What I own:** I designed and launched early access with saved steps, email verification and contact preferences. I built the pre-launch marketplace’s job posting, talent portfolios and application workflows, with human review of AI-assisted job drafts before publishing.
+
+**Next question:** Which types of role can I serve reliably? I’d measure time to the first relevant introduction and the share of introductions where both sides want to continue.
+
+[Read the founder case study](https://guhanp09.github.io/project-portfolio/bytesized-careers/) · [Try the matching tutorial](https://guhanp09.github.io/project-portfolio/bytesized-careers/#tutorial) · [Early access](https://bytesizedcareers.com/early-access) · [Marketplace source](https://github.com/guhanp09/bytesized-careers) · [Onboarding source](https://github.com/guhanp09/bytesized-careers-waitlist)
+
+[![ByteSized Careers case study showing the concierge matching exercise](https://guhanp09.github.io/project-portfolio/assets/previews/bytesized-careers.png)](https://guhanp09.github.io/project-portfolio/bytesized-careers/)
 
 ## Indian Consumer Academy — Consumer education
 
@@ -42,18 +56,6 @@ My product work covers consumer education, creator hiring, search, support routi
 **Decision:** move toward a moderated pilot and prioritize Telugu's remaining quality gap. Native-reader comprehension and actual mobile performance are unmeasured. These are offline retrieval and payload results, not an official TyDi QA score or production user outcomes. The project is independent and has no Google affiliation.
 
 [Code and prototype setup](https://github.com/guhanp09/openatlas) · [Evaluation](https://github.com/guhanp09/openatlas/blob/main/reports/decision.md) · [Product brief](https://github.com/guhanp09/openatlas/blob/main/docs/product-brief.md) · [Research and launch plan](https://github.com/guhanp09/openatlas/blob/main/docs/launch-plan.md)
-
-## ByteSized Careers — Hiring marketplace and early access
-
-**Problem:** creative hiring involves fragmented job information, portfolios, applications and follow-up.
-
-**Built:** CreatorJobs, a pre-launch marketplace with job posting, talent portfolios, applicant pipelines, messaging and interview coordination. An AI-assisted import turns supplied job text or supported public URLs into an editable private draft with source evidence and missing-information review. Manual posting remains available independently of AI.
-
-**Product choice:** require review before imported information becomes a listing. The companion early-access product uses saved onboarding steps, verified email, consent-aware contact capture and protected administration.
-
-**Evidence and status:** the waitlist is deployed; the main marketplace is pre-launch. No adoption or revenue claim is made.
-
-[CreatorJobs marketplace source](https://github.com/guhanp09/bytesized-careers) · [Onboarding source](https://github.com/guhanp09/bytesized-careers-waitlist) · [Early access](https://bytesizedcareers.com/early-access)
 
 ## SourcePatch — Review notes after a source changes
 

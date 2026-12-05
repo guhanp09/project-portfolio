@@ -162,7 +162,10 @@ function setUpTutorial(content) {
     if (!card.hidden) revealTarget();
   });
 
-  if (window.location.hash === '#tutorial') {
-    window.addEventListener('load', () => showStep(0), { once: true });
+  function openFromHash() {
+    if (window.location.hash === '#tutorial' && card.hidden) showStep(0);
   }
+
+  window.addEventListener('load', openFromHash, { once: true });
+  window.addEventListener('hashchange', openFromHash);
 }

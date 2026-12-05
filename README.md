@@ -12,6 +12,7 @@ Runnable source, models, tests and documentation. Each repository describes its 
 
 **[Read the product-work portfolio](product-work.md)** for the problems, implementation choices, measured evidence and next decisions behind the work.
 
+- **[ByteSized Careers — Early demand and founder-led matching](https://guhanp09.github.io/project-portfolio/bytesized-careers/)** — Hundreds of early-access signups and a concierge service that introduces creator-economy job seekers to freelance recruiters with matching requirements.
 - **[Indian Consumer Academy — Audience & Product Iteration](case-studies/indian-consumer-academy.md)** — Consumer-education Instagram channel with 6,120 followers in the reviewed profile snapshot; documented content decisions, creative alternatives and a one-page case study.
 - **[OpenAtlas — Multilingual Search & Launch Evaluation](https://github.com/guhanp09/openatlas)** — English/Bengali/Telugu search prototype; 1,222 held-out queries, language-level quality checks and measured data-saver payloads on a derived TyDi QA retrieval task.
 - **[SourcePatch — Review Notes After Source Changes](https://github.com/guhanp09/sourcepatch)** — Local review of exported NotebookLM notes with versioned evidence, human-approved corrections and 26 authored revision scenarios.

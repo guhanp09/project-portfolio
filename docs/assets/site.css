@@ -171,3 +171,69 @@ li + li { margin-block-start: .3rem; }
 .tutorial-nav { margin-top: .8rem; }
 .tutorial-back:disabled { color: var(--muted); opacity: .65; cursor: default; }
 .tutorial-next { justify-content: center; min-width: 5.7rem; cursor: pointer; }
+
+.bytesized {
+  --accent: #325fcb;
+  --accent-deep: #214ba9;
+  --tint: #edf3ff;
+}
+.bytesized-hero { background: radial-gradient(ellipse at 0 0, #fff 0%, var(--tint) 70%); }
+.founder-brand { display: flex; align-items: center; gap: .55rem; }
+.founder-brand img { border-radius: .35rem; }
+.founder-proof {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .7rem;
+  margin-block-start: 1.5rem;
+}
+.founder-proof > div { border-top: 2px solid var(--accent); padding-block: .65rem 0; }
+.founder-proof dt { font-size: .91rem; color: var(--muted); font-weight: 650; }
+.founder-proof dd {
+  margin: .1rem 0 0;
+  color: var(--accent-deep);
+  font-size: clamp(1.32rem, 2.2vw, 1.9rem);
+  line-height: 1.2;
+  font-weight: 730;
+  letter-spacing: -.035em;
+}
+.candidate-brief { background: #f6f8fe; border-bottom: 1px solid var(--line); padding: .86rem 1.5rem; }
+.candidate-brief h3 { color: var(--accent-deep); font-size: .94rem; }
+.candidate-brief p { margin-top: .28rem; color: var(--muted); }
+.match-criteria dd { font-size: 1.04rem; line-height: 1.35; letter-spacing: -.012em; }
+.founder-section { padding-block: clamp(2.7rem, 6vw, 5rem); }
+.section-heading { max-width: 40rem; }
+.section-heading p { color: var(--muted); margin-top: .65rem; }
+.founder-section .explain-grid { margin-top: 1.75rem; }
+.founder-section article { border-top: 2px solid var(--accent); padding-block-start: .85rem; }
+.founder-section article p { margin-top: .52rem; color: var(--muted); }
+.founder-evidence { background: #eaf0fa; border-block: 1px solid var(--line); padding-block: clamp(2.5rem, 5vw, 4rem); }
+.founder-evidence-grid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(1.65rem, 4.5vw, 4rem); align-items: center; }
+.next-measures { margin-top: 1.25rem; }
+.next-measures > div { border-top: 1px solid #c8d5ea; padding-block: .72rem; }
+.next-measures dt { font-weight: 700; }
+.next-measures dd { margin: .18rem 0 0; color: var(--muted); }
+.source-note { color: var(--muted); font-size: .9rem; margin-top: .55rem; }
+.signup-proof img { display: block; width: 100%; height: auto; border: 1px solid #abbad5; border-radius: .8rem; box-shadow: var(--shadow); }
+.signup-proof figcaption { color: var(--muted); margin-top: .5rem; font-size: .92rem; }
+.founder-links { display: flex; flex-wrap: wrap; gap: .7rem 1.35rem; padding-block: 1.5rem; font-weight: 650; }
+.portfolio-feature {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem 1.5rem;
+  margin-bottom: 1rem;
+  padding: clamp(1.15rem, 3vw, 1.6rem);
+  border: 1px solid #c8d5ea;
+  border-inline-start: 4px solid var(--accent);
+  border-radius: .75rem;
+  background: var(--tint);
+}
+.portfolio-feature h2 { margin: .25rem 0 .4rem; font-size: clamp(1.55rem, 2.4vw, 2rem); }
+.portfolio-feature p:not(.eyebrow) { color: var(--muted); max-width: 41rem; }
+@media (max-width: 50rem) {
+  .founder-evidence-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 38rem) {
+  .candidate-brief { padding-inline: 1rem; }
+}
