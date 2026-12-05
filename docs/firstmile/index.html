@@ -6,8 +6,8 @@
   <meta name="description" content="A higher activation rate can come with a worse experience. Compare three experiments and see which checks lead to review, stop or block.">
   <title>FirstMile · Guhan Purushothaman</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="../assets/site.css">
-  <script src="../assets/site.js" defer></script>
+  <link rel="stylesheet" href="../assets/site.css?v=guide">
+  <script src="../assets/site.js?v=guide" defer></script>
 </head>
 <body class="firstmile">
 <a class="skip" href="#content">Skip to content</a>
@@ -28,7 +28,8 @@
       <h1>Decide when an onboarding change is ready.</h1>
       <p class="lead">A higher activation rate can come with a worse experience. Compare three experiments and see which checks lead to review, stop or block.</p>
       <div class="actions">
-        <a class="button" href="#try">Compare experiments</a>
+        <button class="button" id="tutorial" type="button" hidden>Start tutorial</button>
+        <a class="secondary" href="#try">Compare experiments</a>
         <a class="secondary" href="https://github.com/guhanp09/firstmile/blob/main/reports/guardrail/decision.md">Error guardrail report</a>
       </div>
     </div>
@@ -99,6 +100,24 @@
   </nav>
 </section>
 </main>
+<template id="tutorial-steps">
+  <section data-target=".tabs" data-case="tab-case-1">
+    <h2>Pick an experiment to review</h2>
+    <p>Try the healthy run, more errors, or an allocation mismatch. Each is a synthetic experiment with its own decision about whether the team can act on the result.</p>
+  </section>
+  <section data-target=".detail" data-case="tab-case-1">
+    <h2>Follow the seven-day activation measure</h2>
+    <p>Activation means starting, verifying email, and completing a profile within seven days. The denominator includes everyone assigned who has had the full seven days.</p>
+  </section>
+  <section data-target=".panel:not([hidden]) .metrics" data-case="tab-case-0">
+    <h2>Check the error guardrail</h2>
+    <p>Activation improved by 6.92 percentage points, while the share hitting errors rose 7.50 points. A rise above the 2-point margin stops the variant for investigation.</p>
+  </section>
+  <section data-target=".panel:not([hidden]) .result" data-case="tab-case-2">
+    <h2>Check whether assignment held</h2>
+    <p>The allocation mismatch blocks this result. Investigate assignment and tracking and confirm the mature sample before using the activation estimate in a rollout decision.</p>
+  </section>
+</template>
 <footer class="site-footer">
   <div class="wrap footer-inner">
     <a href="https://github.com/guhanp09/project-portfolio/blob/main/product-work.md">Product portfolio on GitHub</a>

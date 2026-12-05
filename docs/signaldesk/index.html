@@ -6,8 +6,8 @@
   <meta name="description" content="Compare routing policies for the same 3,080 banking support queries. See how a review cutoff changes both wrong suggestions and workload.">
   <title>SignalDesk · Guhan Purushothaman</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="../assets/site.css">
-  <script src="../assets/site.js" defer></script>
+  <link rel="stylesheet" href="../assets/site.css?v=guide">
+  <script src="../assets/site.js?v=guide" defer></script>
 </head>
 <body class="signaldesk">
 <a class="skip" href="#content">Skip to content</a>
@@ -28,7 +28,8 @@
       <h1>Decide which support requests need review.</h1>
       <p class="lead">Compare routing policies for the same 3,080 banking support queries. See how a review cutoff changes both wrong suggestions and workload.</p>
       <div class="actions">
-        <a class="button" href="#try">Compare routing policies</a>
+        <button class="button" id="tutorial" type="button" hidden>Start tutorial</button>
+        <a class="secondary" href="#try">Compare routing policies</a>
         <a class="secondary" href="https://github.com/guhanp09/signaldesk/blob/main/reports/evaluation.md">Routing evaluation</a>
       </div>
     </div>
@@ -98,6 +99,24 @@
   </nav>
 </section>
 </main>
+<template id="tutorial-steps">
+  <section data-target=".tabs" data-case="tab-case-1">
+    <h2>Try a routing policy</h2>
+    <p>Imagine triaging an incoming banking support queue. Pick a policy to see which queries get a suggested route and which go to human review.</p>
+  </section>
+  <section data-target=".panel:not([hidden]) .metrics" data-case="tab-case-1">
+    <h2>Count the incorrectly routed queries</h2>
+    <p>Route all provided a suggestion for every test query. It got 373 of the 3,080 queries wrong. That’s the baseline for deciding when to ask a person to review.</p>
+  </section>
+  <section data-target=".panel:not([hidden]) .metrics" data-case="tab-case-0">
+    <h2>See what the cutoff changes</h2>
+    <p>The review cutoff sends 282 queries to a reviewer and avoids 150 wrong suggestions in the benchmark. Use both numbers to weigh the change in routing quality and review workload.</p>
+  </section>
+  <section data-target=".panel:not([hidden]) .metrics" data-case="tab-case-2">
+    <h2>Size the review workload</h2>
+    <p>Review all sends 3,080 queries to people. Use this as a workload reference for a shadow pilot that measures review time and errors by support intent.</p>
+  </section>
+</template>
 <footer class="site-footer">
   <div class="wrap footer-inner">
     <a href="https://github.com/guhanp09/project-portfolio/blob/main/product-work.md">Product portfolio on GitHub</a>

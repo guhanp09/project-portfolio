@@ -6,8 +6,8 @@
   <meta name="description" content="An exported note can keep its citation after the source adds an exception. Try three examples and decide what needs human review.">
   <title>SourcePatch · Guhan Purushothaman</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="../assets/site.css">
-  <script src="../assets/site.js" defer></script>
+  <link rel="stylesheet" href="../assets/site.css?v=guide">
+  <script src="../assets/site.js?v=guide" defer></script>
 </head>
 <body class="sourcepatch">
 <a class="skip" href="#content">Skip to content</a>
@@ -28,7 +28,8 @@
       <h1>Review notes when their sources change.</h1>
       <p class="lead">An exported note can keep its citation after the source adds an exception. Try three examples and decide what needs human review.</p>
       <div class="actions">
-        <a class="button" href="#try">Review a sample</a>
+        <button class="button" id="tutorial" type="button" hidden>Start tutorial</button>
+        <a class="secondary" href="#try">Review a sample</a>
         <a class="secondary" href="https://guhanp09.github.io/sourcepatch/">Open the full demo</a>
       </div>
     </div>
@@ -99,6 +100,24 @@
   </nav>
 </section>
 </main>
+<template id="tutorial-steps">
+  <section data-target=".tabs" data-case="tab-case-0">
+    <h2>Pick a change to review</h2>
+    <p>Say you’ve exported a study note and its source is revised. Try a limitation, a changed count, or an unlinked note to see what the editor would review.</p>
+  </section>
+  <section data-target=".panel:not([hidden]) .diff-grid" data-case="tab-case-0">
+    <h2>Spot the new limitation</h2>
+    <p>Read the highlighted sentence in the revised evidence. It limits the finding to one course cohort. Reopen any note that generalizes the finding beyond that group.</p>
+  </section>
+  <section data-target=".panel:not([hidden]) .diff-grid" data-case="tab-case-1">
+    <h2>Verify the proposed correction</h2>
+    <p>The count changes from 60 to 80. Compare the two passages, then confirm that the revised passage supports the change you’re about to make.</p>
+  </section>
+  <section data-target=".panel:not([hidden]) .result" data-case="tab-case-2">
+    <h2>Link a source before checking freshness</h2>
+    <p>Here the retention claim lacks a confirmed citation. Ask the editor to attach evidence before judging whether the note is still current.</p>
+  </section>
+</template>
 <footer class="site-footer">
   <div class="wrap footer-inner">
     <a href="https://github.com/guhanp09/project-portfolio/blob/main/product-work.md">Product portfolio on GitHub</a>

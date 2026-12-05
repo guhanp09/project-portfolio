@@ -6,8 +6,8 @@
   <meta name="description" content="Explore what happens when a creative-services marketplace changes category breadth, matching order or fees under limited seller capacity.">
   <title>MarketLane · Guhan Purushothaman</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="../assets/site.css">
-  <script src="../assets/site.js" defer></script>
+  <link rel="stylesheet" href="../assets/site.css?v=guide">
+  <script src="../assets/site.js?v=guide" defer></script>
 </head>
 <body class="marketlane">
 <a class="skip" href="#content">Skip to content</a>
@@ -28,7 +28,8 @@
       <h1>Start where buyers can get a match.</h1>
       <p class="lead">Explore what happens when a creative-services marketplace changes category breadth, matching order or fees under limited seller capacity.</p>
       <div class="actions">
-        <a class="button" href="#try">Compare launch policies</a>
+        <button class="button" id="tutorial" type="button" hidden>Start tutorial</button>
+        <a class="secondary" href="#try">Compare launch policies</a>
         <a class="secondary" href="https://github.com/guhanp09/marketlane/blob/main/reports/decision.md">Decision memo</a>
       </div>
     </div>
@@ -124,6 +125,28 @@
   </nav>
 </section>
 </main>
+<template id="tutorial-steps">
+  <section data-target=".tabs" data-case="tab-case-0">
+    <h2>Pick a marketplace policy</h2>
+    <p>Use the four options to change how requests are matched, how widely the marketplace launches, or what fee it charges. Start with Oldest first, the two-category baseline.</p>
+  </section>
+  <section data-target=".panel:not([hidden]) .meter" data-case="tab-case-0">
+    <h2>Check how many requests get filled</h2>
+    <p>Oldest first fills 93.7% of simulated requests. Compare that with 90.3% for Daily optimizer. Serving aging requests earlier can keep them from expiring.</p>
+  </section>
+  <section data-target=".panel:not([hidden]) .metrics" data-case="tab-case-1">
+    <h2>Read wait time alongside fill</h2>
+    <p>The daily optimizer reports a 0.73-day P90 wait, compared with 1.90 days for Oldest first. Read the faster waits together with the lower fill rate.</p>
+  </section>
+  <section data-target=".panel:not([hidden]) .meter" data-case="tab-case-2">
+    <h2>See what broader coverage costs</h2>
+    <p>With eight categories, the model fills 75.1% of requests. Launching in two categories concentrates limited seller capacity and lets the pilot measure where demand goes unserved.</p>
+  </section>
+  <section data-target=".panel:not([hidden]) .metrics" data-case="tab-case-3">
+    <h2>Check the fee and fill trade-off</h2>
+    <p>The 25% fee scenario raises modeled contribution to 7,024 units per run and fills 83.0% of requests. Test seller acceptance and buyer fill in the pilot before changing the fee.</p>
+  </section>
+</template>
 <footer class="site-footer">
   <div class="wrap footer-inner">
     <a href="https://github.com/guhanp09/project-portfolio/blob/main/product-work.md">Product portfolio on GitHub</a>

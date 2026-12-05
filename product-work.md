@@ -2,9 +2,9 @@
 
 My product work covers consumer education, creator hiring, search, support routing and experimentation. The six projects below began as independent work over several years. I used AI-assisted tools to consolidate, document and publish this portfolio. The features and results on this page describe the linked versions and evaluations.
 
-**[Explore the interactive project walkthroughs](https://guhanp09.github.io/project-portfolio/)**
+**[Explore the guided project tutorials](https://guhanp09.github.io/project-portfolio/)**
 
-[![Five interactive product case studies](https://guhanp09.github.io/project-portfolio/assets/previews/portfolio.png)](https://guhanp09.github.io/project-portfolio/)
+[![Five guided product tutorials](https://guhanp09.github.io/project-portfolio/assets/previews/portfolio.png?v=guide)](https://guhanp09.github.io/project-portfolio/)
 
 | Project | Original project work | GitHub portfolio record |
 | --- | --- | --- |
@@ -31,7 +31,7 @@ My product work covers consumer education, creator hiring, search, support routi
 
 ## OpenAtlas — Multilingual information access
 
-[Open the walkthrough](https://guhanp09.github.io/project-portfolio/openatlas/)
+[Start the guided tutorial](https://guhanp09.github.io/project-portfolio/openatlas/#tutorial)
 
 **Problem:** a reader needs useful sources in a chosen language, enough context to judge them, and control over preview size.
 
@@ -57,7 +57,7 @@ My product work covers consumer education, creator hiring, search, support routi
 
 ## SourcePatch — Review notes after a source changes
 
-[Open the walkthrough](https://guhanp09.github.io/project-portfolio/sourcepatch/)
+[Start the guided tutorial](https://guhanp09.github.io/project-portfolio/sourcepatch/#tutorial)
 
 **Problem:** a cited passage can stay the same while a change elsewhere in its source alters what the note should say.
 
@@ -69,7 +69,7 @@ My product work covers consumer education, creator hiring, search, support routi
 
 ## SignalDesk — Support routing with human review
 
-[Open the walkthrough](https://guhanp09.github.io/project-portfolio/signaldesk/)
+[Start the guided tutorial](https://guhanp09.github.io/project-portfolio/signaldesk/#tutorial)
 
 **Problem:** support teams need useful routing suggestions without treating every model prediction as reliable.
 
@@ -83,7 +83,7 @@ My product work covers consumer education, creator hiring, search, support routi
 
 ## FirstMile — Experiment checks for onboarding
 
-[Open the walkthrough](https://guhanp09.github.io/project-portfolio/firstmile/)
+[Start the guided tutorial](https://guhanp09.github.io/project-portfolio/firstmile/#tutorial)
 
 **Problem:** an onboarding experiment can look successful when event instrumentation, incomplete observation windows or increased errors make the result unreliable.
 
@@ -97,7 +97,7 @@ My product work covers consumer education, creator hiring, search, support routi
 
 ## MarketLane — Choosing a marketplace matching policy
 
-[Open the walkthrough](https://guhanp09.github.io/project-portfolio/marketlane/)
+[Start the guided tutorial](https://guhanp09.github.io/project-portfolio/marketlane/#tutorial)
 
 **Problem:** a creative-services marketplace must choose launch breadth, fees and allocation rules while balancing fulfilment, seller payouts and platform contribution.
 

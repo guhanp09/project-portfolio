@@ -119,3 +119,55 @@ li + li { margin-block-start: .3rem; }
 @media (max-width: 23rem) {
   .diff-grid { grid-template-columns: 1fr; }
 }
+
+/* Tutorial controls stay close to the feature they explain. */
+.actions button { cursor: pointer; }
+.tutorial-spotlight {
+  position: fixed;
+  z-index: 10;
+  pointer-events: none;
+  border: 2px solid #ffe7ab;
+  border-radius: .65rem;
+  box-shadow: 0 0 0 100vmax #101822ae;
+}
+.tutorial-card {
+  position: fixed;
+  z-index: 11;
+  width: min(22rem, 100% - 1.5rem);
+  max-height: calc(100dvh - 1.5rem);
+  overflow: auto;
+  padding: 1.05rem 1.15rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: .85rem;
+  background: var(--white);
+  box-shadow: 0 16px 48px #10182245;
+}
+.tutorial-card[data-docked] { max-height: 48dvh; }
+.tutorial-progress, .tutorial-nav { display: flex; justify-content: space-between; align-items: center; gap: .7rem; }
+.tutorial-progress p { color: var(--accent-deep); font-size: .87rem; font-weight: 700; }
+.tutorial-progress button, .tutorial-back {
+  min-height: 2.5rem;
+  padding-inline: .45rem;
+  border: 0;
+  border-radius: .35rem;
+  background: transparent;
+  color: var(--accent-deep);
+  font-size: .9rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+.tutorial-progress button:hover, .tutorial-back:not(:disabled):hover { background: var(--tint); }
+.tutorial-bar {
+  height: .25rem;
+  margin: .15rem 0 .9rem;
+  border-radius: 1rem;
+  background: var(--tint);
+  overflow: hidden;
+}
+.tutorial-bar span { display: block; width: var(--progress); height: 100%; background: var(--accent); }
+.tutorial-card h2 { font-size: 1.34rem; line-height: 1.24; letter-spacing: -.025em; }
+.tutorial-card h2:focus { outline: none; }
+.tutorial-copy { margin-top: .48rem; color: var(--muted); font-size: .96rem; line-height: 1.5; }
+.tutorial-nav { margin-top: .8rem; }
+.tutorial-back:disabled { color: var(--muted); opacity: .65; cursor: default; }
+.tutorial-next { justify-content: center; min-width: 5.7rem; cursor: pointer; }

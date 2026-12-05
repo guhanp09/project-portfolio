@@ -6,8 +6,8 @@
   <meta name="description" content="Readers choose a language and inspect source passages before opening them. Compare the ranking results and see where the next reader test should start.">
   <title>OpenAtlas · Guhan Purushothaman</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="../assets/site.css">
-  <script src="../assets/site.js" defer></script>
+  <link rel="stylesheet" href="../assets/site.css?v=guide">
+  <script src="../assets/site.js?v=guide" defer></script>
 </head>
 <body class="openatlas">
 <a class="skip" href="#content">Skip to content</a>
@@ -28,7 +28,8 @@
       <h1>Find a source in the language you choose.</h1>
       <p class="lead">Readers choose a language and inspect source passages before opening them. Compare the ranking results and see where the next reader test should start.</p>
       <div class="actions">
-        <a class="button" href="#try">Compare languages</a>
+        <button class="button" id="tutorial" type="button" hidden>Start tutorial</button>
+        <a class="secondary" href="#try">Compare languages</a>
         <a class="secondary" href="https://github.com/guhanp09/openatlas/blob/main/reports/decision.md">Search evaluation</a>
       </div>
     </div>
@@ -114,6 +115,24 @@
   </nav>
 </section>
 </main>
+<template id="tutorial-steps">
+  <section data-target=".tabs" data-case="tab-case-0">
+    <h2>Choose the reader’s language</h2>
+    <p>Select Telugu, Bengali, or English. Each tab measures how often a relevant passage shows up in the first five results for that language.</p>
+  </section>
+  <section data-target=".panel:not([hidden]) .meters" data-case="tab-case-0">
+    <h2>Compare the ranking methods</h2>
+    <p>In Telugu, adding character matches moved top-five recall from 71.7% to 75.2%. That still leaves about one in four queries without a relevant result in the first five.</p>
+  </section>
+  <section data-target=".panel:not([hidden]) .panel-title" data-case="tab-case-1">
+    <h2>Check the query count</h2>
+    <p>The Bengali gain is based on 113 held-out queries. Telugu had 669. Use the query count and the actual missed examples to plan follow-up testing with native readers.</p>
+  </section>
+  <section data-target=".detail" data-case="tab-case-0">
+    <h2>Give readers control over context</h2>
+    <p>Compact previews used 39.8% fewer response bytes on average. The prototype lets readers expand a preview when they need more of the passage to judge the source.</p>
+  </section>
+</template>
 <footer class="site-footer">
   <div class="wrap footer-inner">
     <a href="https://github.com/guhanp09/project-portfolio/blob/main/product-work.md">Product portfolio on GitHub</a>
