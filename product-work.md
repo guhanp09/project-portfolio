@@ -4,6 +4,13 @@ My product work covers consumer education, creator hiring, search, support routi
 
 **[Explore the guided project tutorials](https://guhanp09.github.io/project-portfolio/)**
 
+## Cryptocurrency projects
+
+- **Crypto Settlement Operations.** Mapped deposit and custody exceptions to decisions an operations team can act on. The engine requires independent approval to release a hold and compensates an orphaned credit without deleting its history. A local benchmark verifies 2,000 balanced entries on database reopen. [Inspect reconciliation](https://guhanp09.github.io/crypto-settlement-operations/?view=reconciliation) · [Architecture, source and tests](https://github.com/guhanp09/crypto-settlement-operations#readme).
+- **DeFi Treasury Risk Lab.** Modelled when an operator can trust a liquidation figure. The engine reports eligibility, capacity and price coverage separately, using six synthetic scenarios and observed moves applied to a synthetic book. [Inspect an oracle incident](https://guhanp09.github.io/defi-treasury-risk-lab/?scenario=oracle) · [Assumptions, source and tests](https://github.com/guhanp09/defi-treasury-risk-lab#readme).
+
+## Project timeline
+
 [![Product case studies and guided tutorials](https://guhanp09.github.io/project-portfolio/assets/previews/portfolio.png?v=bytesized)](https://guhanp09.github.io/project-portfolio/)
 
 | Project | Original project work | GitHub portfolio record |

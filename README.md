@@ -2,6 +2,11 @@
 
 Runnable source, models, tests and documentation. Each repository describes its own scope and distinguishes simulations, synthetic data and reconstructed source from measured or original artifacts.
 
+## Cryptocurrency projects
+
+- **[Crypto Settlement Operations](https://github.com/guhanp09/crypto-settlement-operations#readme)** builds an auditable deposit workflow with chain finality, linked reorg reversals and independent custody checks. [Trace a deposit reversal](https://guhanp09.github.io/crypto-settlement-operations/?deposit=D-1007).
+- **[DeFi Treasury Risk Lab](https://github.com/guhanp09/defi-treasury-risk-lab#readme)** compares collateral, debt, liquidity and unreliable prices across 240 synthetic positions. [Replay 28 days of observed market moves](https://guhanp09.github.io/defi-treasury-risk-lab/?view=history).
+
 ## Supply chain and business planning
 
 **[Read the planning portfolio](planning-work.md)** for FC capacity, same-day promise constraints, inventory risk and financial planning.
