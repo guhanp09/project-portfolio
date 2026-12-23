@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Advertising incrementality | Guhan Purushothaman</title>
+<meta name="description" content="Ten bouquet orders for ₹2,400 looked good enough to scale. If three customers would have bought anyway, the cost per extra sale rises from ₹240 to ₹343. The shop wants to spend at most ₹300.">
+<link rel="icon" href="data:,"><link rel="stylesheet" href="../../sales/field.css?v=2"></head>
+<body><header><b>Guhan Purushothaman</b><nav aria-label="Sales portfolio"><a href="../../sales/">All work</a><a href="../../sales/new-advertisers/">Prospecting</a><a href="../../bytesized-careers/advertisers/">Referrals</a><a href="../../sales/new-advertisers/economics/">Economics</a><a aria-current="page" href="../../sales/gift-shop/">Incrementality</a></nav></header>
+<main><section class="hero"><div><small>04 &nbsp; / &nbsp; Advertising incrementality</small><h1>Which orders did the ad create?</h1><p class="intro">Ten bouquet orders for ₹2,400 looked good enough to scale. If three customers would have bought anyway, the cost per extra sale rises from ₹240 to ₹343. The shop wants to spend at most ₹300.</p><div class="links"><a class="btn primary" href="#evidence">See the experiment</a><a href="search-plan.pdf">Original Chennai plan</a></div></div>
+<div class="dark"><small>Chennai gift shop · Simulation</small><div class="big" id="acq"></div><p>Cost per additional order</p><label for="natural">Orders that would happen anyway <b id="organic"></b></label><input id="natural" type="range" min="0" max="10" value="3">
+<div id="decision" aria-live="polite"></div></div></section>
+<section class="spread"><small>What changes the recommendation?</small><div class="pair"><div><h2>Eight additional orders clear the hurdle.</h2><p>Each order leaves ₹400 before advertising. The owner needs to retain ₹100. At ₹2,400, six extra sales cover the ads. Seven still leave just ₹57 per extra order. Eight retain the full ₹100.</p><p>The general gift ads generated only five attributed orders on the same budget. Even if all five were additional, that would cost ₹480 each. I’d pause that group and test bouquets before raising spend.</p></div>
+<div class="box"><small>Attribution vs incrementality</small><h3>Who was allowed to see an ad?</h3><p>The people who actually see ads may already be more interested. To see how large the selection effect can look, I analysed a public benchmark assembled from randomised advertising tests.</p><p>It contains no Chennai shop customers. The shop model shows what a decision costs. The benchmark shows how to measure lift.</p></div></div></section>
+<section class="spread" id="evidence"><small>Independent analysis &nbsp; / &nbsp; Criteo uplift benchmark</small><h2>One dataset, two wildly different answers.</h2><div class="pair"><div><div class="big">13,979,592</div><p>Records across four data files. Comparing exposed users with everyone else gives a conversion gap about <strong>46 times</strong> as large as the gap between assigned groups.</p><p>Only 3.60% of the eligible arm recorded an exposure. Whether an ad was delivered was determined after assignment. Selection and delivery both affect the comparison. I keep users in the group to which they were assigned.</p></div>
+<div class="tile"><small>Difference per 10,000 records</small><div class="stat"><span>Exposed vs unexposed</span><b>524.75</b></div><div class="track"><i class="alt" style="width:100%"></i></div><div class="stat"><span>Eligible vs withheld</span><b>11.52</b></div><div class="track"><i style="width:2.195%"></i></div>
+<p>Within the released sample, eligible users converted at 0.309% and controls at 0.194%. The difference has an approximate 95% interval of 10.85 to 12.19 per 10,000.</p></div></div>
+<p class="note"><strong>Limit.</strong> Criteo sampled the data unevenly for privacy. These are contrasts within its published benchmark. They cannot recover the original campaign’s true lift or predict returns for an Indian merchant.</p>
+<details><summary>Inspect counts and denominators</summary><div class="scroll"><table class="num"><thead><tr><th>Group</th><th>Rows</th><th>Conversions</th><th>Rate</th></tr></thead><tbody id="counts"></tbody></table></div>
+<p>The first two rows compare treatment assignment. The last two regroup the same population by recorded exposure. A user appears in one row per comparison. Exposure and post-assignment visits never enter the targeting rules.</p></details></section>
+<section class="spread"><small>Targeting test &nbsp; / &nbsp; 5,589,511 held-out records</small><h2>Should I pay for a more complicated model?</h2>
+<p>I compared targeting people likely to buy when eligible with targeting people whose predicted purchase probability changes most with eligibility. Both rules see the same training data and have the same audience allowance. Select a share of the audience.</p>
+<div class="tags" id="shares"><button>10%</button><button>20%</button><button>50%</button><button>100%</button></div>
+<div class="pair"><div class="box"><small>Additional conversions per 10,000 selected</small><div id="bars"></div><p class="note">Brackets show approximate 95% intervals. The random rule uses the same number of records as either model.</p></div><div class="dark" id="verdict" aria-live="polite"></div></div>
+<h3>My recommendation</h3><p>At 20% reach, the models agree on nearly 97% of the audience. Only 37,509 places change hands in each list. I’d retain the simpler rule and test the people on whom the two models disagree before funding a switch. At 10%, the simpler rule leads on this split, but I’d replicate that result before adopting it.</p>
+<details><summary>How the holdout and intervals work</summary><p>I split rows with a seeded random generator before fitting. Training uses 8,390,081 records. I divided each of the twelve anonymous features into training deciles, combined all 66 feature pairs and estimated conversion rates separately by assignment in each cell. The rates shrink toward the training base in each arm with 500 pseudo-observations. Both policies use the same grids.</p>
+<p>The first ranks by estimated eligible probability. The second ranks by estimated eligible probability minus control probability. I evaluated the top fraction on untouched rows using the difference in conversion proportions. Random ranking is a seeded baseline. The program uses a shared random order to break ties.</p>
+<p>The interval for the difference between rankings uses paired influence contributions to account for the two lists overlapping. The intervals condition on this fitted model and assume independent rows. They exclude retraining variability, unknown campaign clusters, sampling distortion and adjustment for trying several coverage levels. Treat coverage comparisons as exploratory.</p>
+<div class="scroll"><table class="num"><thead><tr><th>Policy</th><th>Eligible conversions / rows</th><th>Control conversions / rows</th></tr></thead><tbody id="audit"></tbody></table></div></details></section>
+<section class="spread"><small>Returning to the shop</small><h2>A sensible test for a small budget</h2><div class="pair"><div><h3>Would a local test be precise enough?</h3><p>With 2% of eligible prospects buying without ads and a goal of 3%, a standard two-arm test needs roughly 3,826 independent prospects per arm. Try a different expected rate.</p><div class="fields"><label>Control rate (%)<input type="number" id="p0" min="0.01" max="99.99" step="0.01" value="2"></label><label>Target rate (%)<input type="number" id="p1" min="0.01" max="99.99" step="0.01" value="3"></label></div><div class="result" id="power"></div><p class="note">Approximation for independent binary outcomes, two-sided 5% significance and 80% power. A geographic or time-block experiment needs a separate calculation using historical variation.</p></div>
+<div><h3>Don’t promise precision from ten orders</h3><p>First check that paid and cancelled orders can be reconciled. If locations are scarce, pair similar trading days, randomly switch non-brand ads on within each pair and preserve the same staffing and offer. Avoid festival weeks and separate brand searches. Allow a washout period for late purchases.</p><p>Compare all paid, delivered orders and contribution between paired windows. Check spillover, stockouts and orders brought forward. If history suggests too few independent windows, keep the budget capped and report the uncertainty. Only recommend expansion if conservative estimates clear the ₹300 target.</p></div></div></section>
+<section class="spread"><small>Reproduce the analysis</small><h2>From the published files to the decision</h2><p><a href="https://huggingface.co/datasets/criteo/criteo-uplift">Criteo Uplift</a> by Diemert, Betlei, Renaudin and Amini, <a href="https://openreview.net/pdf?id=Q83-QeTB9lS">A Large Scale Benchmark for Uplift Modeling</a> (2018). I derived the aggregate statistics and targeting comparisons here from the released sample. Data-derived results are shared under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.</p>
+<div class="links"><a href="https://github.com/guhanp09/project-portfolio/tree/main/docs/sales/gift-shop/methods">Code and instructions</a><a href="methods/incrementality.json">Counts, intervals and file hashes</a><a href="search-plan.pdf">Original budget plan</a></div></section>
+<script>const results={
+  "n": 13979592,
+  "nTest": 5589511,
+  "seed": 207,
+  "overall": {
+    "conversion": {
+      "nt": 11882655,
+      "nc": 2096937,
+      "yt": 36711,
+      "yc": 4063,
+      "per10k": 11.518730521316279,
+      "lo": 10.845045523244808,
+      "hi": 12.19241551938775
+    },
+    "visit": {
+      "nt": 11882655,
+      "nc": 2096937,
+      "yt": 576824,
+      "yc": 80105,
+      "per10k": 103.42403129198284,
+      "lo": 100.5562294406053,
+      "hi": 106.29183314336036
+    },
+    "exposure": {
+      "nt": 11882655,
+      "nc": 2096937,
+      "yt": 428212,
+      "yc": 0,
+      "per10k": 360.36727482199893,
+      "lo": 359.3075277049034,
+      "hi": 361.4270219390945
+    },
+    "asSeen": {
+      "nt": 428212,
+      "nc": 13551380,
+      "yt": 23031,
+      "yc": 17743,
+      "per10k": 524.7479379024179,
+      "lo": 517.9882758164656,
+      "hi": 531.5075999883701
+    }
+  },
+  "cuts": {
+    "10": {
+      "n": 558951,
+      "overlap": 523239,
+      "risk": {
+        "nt": 482734,
+        "nc": 76217,
+        "yt": 12567,
+        "yc": 1348,
+        "per10k": 83.46627596776968,
+        "lo": 73.08618209083828,
+        "hi": 93.84636984470106
+      },
+      "lift": {
+        "nt": 483096,
+        "nc": 75855,
+        "yt": 12454,
+        "yc": 1337,
+        "per10k": 81.53821895311397,
+        "lo": 71.16219170839227,
+        "hi": 91.91424619783565
+      },
+      "random": {
+        "nt": 475489,
+        "nc": 83462,
+        "yt": 1444,
+        "yc": 175,
+        "per10k": 9.401110199796104,
+        "lo": 5.925928296329219,
+        "hi": 12.876292103262989
+      },
+      "diff": -1.9280570146557068,
+      "dlo": -3.5209757743002523,
+      "dhi": -0.33513825501116146
+    },
+    "20": {
+      "n": 1117902,
+      "overlap": 1080393,
+      "risk": {
+        "nt": 959197,
+        "nc": 158705,
+        "yt": 13660,
+        "yc": 1485,
+        "per10k": 48.8409565383229,
+        "lo": 43.543801112789225,
+        "hi": 54.13811196385658
+      },
+      "lift": {
+        "nt": 959315,
+        "nc": 158587,
+        "yt": 13659,
+        "yc": 1481,
+        "per10k": 48.99562015423171,
+        "lo": 43.70115464848335,
+        "hi": 54.29008565998007
+      },
+      "random": {
+        "nt": 950695,
+        "nc": 167207,
+        "yt": 2947,
+        "yc": 335,
+        "per10k": 10.963328493481923,
+        "lo": 8.5461891893149,
+        "hi": 13.380467797648944
+      },
+      "diff": 0.1546636159088095,
+      "dlo": -0.3314140683079649,
+      "dhi": 0.640741300125584
+    },
+    "50": {
+      "n": 2794755,
+      "overlap": 2731648,
+      "risk": {
+        "nt": 2381141,
+        "nc": 413614,
+        "yt": 14537,
+        "yc": 1599,
+        "per10k": 22.39133056966811,
+        "lo": 20.25692498124887,
+        "hi": 24.52573615808735
+      },
+      "lift": {
+        "nt": 2381205,
+        "nc": 413550,
+        "yt": 14548,
+        "yc": 1598,
+        "per10k": 22.454082866639187,
+        "lo": 20.31978039569493,
+        "hi": 24.588385337583446
+      },
+      "random": {
+        "nt": 2376006,
+        "nc": 418749,
+        "yt": 7301,
+        "yc": 835,
+        "per10k": 10.787690755862043,
+        "lo": 9.26421715745773,
+        "hi": 12.311164354266353
+      },
+      "diff": 0.06275229697107676,
+      "dlo": -0.0026406791624696974,
+      "dhi": 0.1281452731046232
+    },
+    "100": {
+      "n": 5589511,
+      "overlap": 5589511,
+      "risk": {
+        "nt": 4751452,
+        "nc": 838059,
+        "yt": 14801,
+        "yc": 1625,
+        "per10k": 11.760434846318509,
+        "lo": 10.693583355919833,
+        "hi": 12.827286336717183
+      },
+      "lift": {
+        "nt": 4751452,
+        "nc": 838059,
+        "yt": 14801,
+        "yc": 1625,
+        "per10k": 11.760434846318509,
+        "lo": 10.693583355919833,
+        "hi": 12.827286336717183
+      },
+      "random": {
+        "nt": 4751452,
+        "nc": 838059,
+        "yt": 14801,
+        "yc": 1625,
+        "per10k": 11.760434846318509,
+        "lo": 10.693583355919833,
+        "hi": 12.827286336717183
+      },
+      "diff": 0.0,
+      "dlo": 0.0,
+      "dhi": 0.0
+    }
+  },
+  "software": {
+    "numpy": "2.3.5",
+    "duckdb": "2.0.1"
+  },
+  "files": [
+    "5fd12ccdfc1aa084b4c22b2a7b13655a56812cf2018d04c27a3cadb8a4f28fee",
+    "59364d8791d04e4ff1408a2720b75555cf184be7e1b779cb7eb82db50ad58771",
+    "ad6295daa66c680d82cefd422cd95e78cd186215cd8e8ea09f9c07110efc90da",
+    "7c8c947589319b770338a640699ff1c5fce1bbcb5d049b7baec1311099b1b6af"
+  ]
+}
+;</script><script src="lift.js"></script>
+</main>
+<footer><a href="../../sales/">Sales and advertising</a><a href="../../sales/new-advertisers/">Next · Prospecting →</a></footer></body></html>

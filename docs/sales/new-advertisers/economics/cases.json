@@ -1,0 +1,8 @@
+[
+["Welcome kits",[75000,60000,0,0,5000,0,20,100,5,1,0],"Who pays the extra ₹100 per kit for individual delivery?","Enter ₹5,000 in extra freight for the seller-paid case. To model a full recharge, leave net freight at zero and change the close rate to 10%."],
+["Homemade food",[900,610,0,0,120,0,30,80,100,15,600],"How many additional batches can leave the kitchen before the delivery cut-off?","Use delivered, paid orders. Exclude current subscribers from a customer acquisition test. If expected extra sales exceed available batches, limit the campaign by postcode or sell a later date."],
+["Jewellery",[45000,35000,0,0,4500,0,12,60,50,5,3500],"Would this shopper have bought the same piece at the festival next month?","Use store appointment and invoice IDs. Allow for returns, and measure over a second buying window to check whether the film merely brought a planned purchase forward."],
+["Machinery",[600000,470000,15000,0,55000,0,10,75,40,2,7500],"Can two more installations fit the service calendar?","Count qualified site surveys. Route distributor-led quotes separately. A long sales cycle may require a later read even if the 90-day advertising limit is fixed."],
+["Handmade gifts",[2600,1650,100,600,300,0,35,90,40,3,300],"Which booked order would have to move to fit this rush gift?","If the rush order displaces ₹600 of contribution, even a sale can destroy value. Release unused dates first. Drop displacement to zero to see the difference."],
+["Hiring platform",[7000,3400,0,0,1600,600,25,75,50,8,1000],"Is a second booking likely to generate a fee after matching time and refunds?","This is a hypothetical fee model. Use collected platform fees rather than freelancer billings. Remove the ₹600 expected repeat contribution if it lacks evidence."]
+]

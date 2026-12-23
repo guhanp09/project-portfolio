@@ -2,6 +2,17 @@
 
 Runnable source, models, tests and documentation. Each repository describes its own scope and distinguishes simulations, synthetic data and reconstructed source from measured or original artifacts.
 
+## Sales and advertising
+
+**[Try the four decision tools](https://guhanp09.github.io/project-portfolio/sales/)** or [download the Excel model](https://guhanp09.github.io/project-portfolio/sales/new-advertisers/sales-model.xlsx).
+
+| Decision | Evidence and working files |
+| --- | --- |
+| [Which ten industrial suppliers would I call?](https://guhanp09.github.io/project-portfolio/sales/new-advertisers/) | [Two directories and 25 account briefs](docs/sales/new-advertisers/methods), [five owner proposals](docs/sales/new-advertisers/owner-briefs.pdf) and a simulated 90-day forecast. |
+| [When does a creator introduction make sense?](https://guhanp09.github.io/project-portfolio/bytesized-careers/advertisers/) | An extension to ByteSized Careers. [Twelve fictional briefs and a blank experiment log](docs/bytesized-careers/advertisers). |
+| [What can the seller afford per customer?](https://guhanp09.github.io/project-portfolio/sales/new-advertisers/economics/) | Six adjustable order models extend the [welcome-kit pitch](docs/sales/new-advertisers/sales-proposal.pdf). |
+| [How many sales did the ads add?](https://guhanp09.github.io/project-portfolio/sales/gift-shop/) | A revision of the Chennai simulation with a separate [reproducible Criteo analysis](docs/sales/gift-shop/methods) on 13,979,592 records. |
+
 ## Cryptocurrency projects
 
 - **[Crypto Settlement Operations](https://github.com/guhanp09/crypto-settlement-operations#readme)** builds an auditable deposit workflow with quorum finality, receipt identity and balancing entries. A public Sepolia witness reconstructs the trie from 184 receipts. [Replay a moved deposit](https://guhanp09.github.io/crypto-settlement-operations/?view=finality&step=03-reorg).
